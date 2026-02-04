@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Find Jobs | HireReady</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container nav-flex">
+            <a href="index.html" class="logo">Hire<span>Ready</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="jobs.html" class="active">Find Jobs</a></li>
+                <li><a href="company.html">Companies</a></li>
+            </ul>
+            <div class="nav-auth">
+                <a href="auth.html" class="btn btn-outline">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container jobs-page-layout">
+        
+        <aside class="filters-sidebar">
+            <h3>Filters</h3>
+            
+            <div class="filter-group">
+                <h4>Job Type</h4>
+                <label><input type="checkbox" checked> Full-time</label>
+                <label><input type="checkbox"> Part-time</label>
+                <label><input type="checkbox"> Remote</label>
+                <label><input type="checkbox"> Contract</label>
+            </div>
+
+            <div class="filter-group">
+                <h4>Salary Range</h4>
+                <select class="filter-select">
+                    <option>$40k - $60k</option>
+                    <option>$60k - $90k</option>
+                    <option>$100k+</option>
+                </select>
+            </div>
+
+            <div class="filter-group">
+                <h4>Experience Level</h4>
+                <label><input type="radio" name="exp"> Entry Level</label>
+                <label><input type="radio" name="exp"> Mid Level</label>
+                <label><input type="radio" name="exp"> Senior Level</label>
+            </div>
+
+            <button class="btn btn-primary btn-block">Apply Filters</button>
+        </aside>
+
+        <section class="jobs-list">
+            <div class="jobs-header">
+                <h2>Showing 124 Jobs</h2>
+            </div>
+
+            <div class="job-cards-container">
+                <article class="card job-card">
+                    <div class="card-body">
+                        <span class="badge">New</span>
+                        <h3>Senior UI/UX Designer</h3>
+                        <p class="company-name">CreativeCloud Agency</p>
+                        <p class="job-location">New York (Remote)</p>
+                        <div class="skill-tags">
+                            <span class="tag">Figma</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">Prototyping</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="salary">$90k - $120k</span>
+                        <a href="job-detail.html" class="btn btn-primary">Details</a>
+                    </div>
+                </article>
+
+                <article class="card job-card">
+                    <div class="card-body">
+                        <h3>Frontend Developer</h3>
+                        <p class="company-name">TechFlow Solutions</p>
+                        <p class="job-location">San Francisco, CA</p>
+                        <div class="skill-tags">
+                            <span class="tag">CSS Grid</span>
+                            <span class="tag">Flexbox</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="salary">$100k - $130k</span>
+                        <a href="job-detail.html" class="btn btn-primary">Details</a>
+                    </div>
+                </article>
+
+                <article class="card job-card">
+                    <div class="card-body">
+                        <h3>Marketing Manager</h3>
+                        <p class="company-name">Growthly</p>
+                        <p class="job-location">Austin, TX</p>
+                        <div class="skill-tags">
+                            <span class="tag">SEO</span>
+                            <span class="tag">Analytics</span>
+                        </div>
+                    </div>
+                    <div class="card-footer">
+                        <span class="salary">$70k - $85k</span>
+                        <a href="job-detail.html" class="btn btn-primary">Details</a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-link active">1</a>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <span>...</span>
+                <a href="#" class="page-link">12</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 HireReady. Built with pure HTML/CSS.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
